@@ -1,0 +1,225 @@
+Name
+Symbol
+Shares
+Price
+Average cost
+Total return
+Equity
+Amplify Transformational Data Sharing ETF
+BLOK
+11.327
+44.33
+49.53
+58.90
+502.10
+WisdomTree India Earnings Fund
+EPI
+16.885
+45.82
+47.94
+35.86
+773.69
+iShares Ethereum Trust ETF
+ETHA
+8.174
+26.15
+26.97
+6.74
+213.76
+Fidelity Covington Trust Fidelity Crypto Industry and Digital Payments ETF
+FDIG
+14.706
+33.30
+38.01
+69.29
+489.71
+iShares Gold Trust
+IAU
+12.325
+50.15
+50.23
+1.03
+618.12
+iShares Bitcoin Trust ETF
+IBIT
+21.454
+55.30
+40.87
+309.55
+1,186.38
+iShares Morningstar Growth ETF
+ILCG
+28.359
+89.59
+85.09
+127.75
+2,540.65
+iShares MSCI India ETF
+INDA
+10.33
+53.42
+54.41
+10.18
+551.82
+iShares Russell 1000 Growth ETF
+IWF
+6.066
+400.63
+379.60
+127.59
+2,430.24
+iShares Russell Top 200 Growth ETF
+IWY
+9.077
+234.35
+224.40
+90.29
+2,127.29
+iShares MSCI China ETF
+MCHI
+16.319
+46.02
+45.14
+14.40
+751.00
+Vanguard Mega Cap ETF
+MGC
+9.133
+211.00
+208.10
+26.49
+1,926.99
+Vanguard Mega Cap 300 Growth ETF
+MGK
+6.125
+346.00
+329.47
+101.24
+2,119.34
+Microsoft
+MSFT
+0.013
+418.61
+403.21
+0.20
+5.32
+Invesco Exchange-Traded Fund Trust II Invesco NASDAQ 100 ETF
+QQQM
+7.218
+210.16
+201.49
+62.60
+1,516.85
+abrdn Physical Silver Shares ETF
+SIVR
+15.594
+28.22
+29.49
+19.96
+439.99
+VanEck Semiconductor ETF
+SMH
+5.629
+244.99
+244.72
+1.50
+1,379.10
+iShares MSCI India Small-Cap ETF
+SMIN
+15.406
+77.01
+80.64
+56.05
+1,186.35
+iShares Semiconductor ETF
+SOXX
+3.219
+216.82
+229.65
+41.30
+697.90
+Vanguard Small-Cap ETF
+VB
+5.958
+240.02
+238.44
+9.40
+1,430.05
+Vanguard FTSE Developed Markets ETF
+VEA
+19.363
+47.79
+50.43
+51.14
+925.36
+Vanguard Financials ETF
+VFH
+13.883
+117.87
+120.04
+30.06
+1,636.34
+Vanguard Information Technology ETF
+VGT
+4.492
+621.34
+585.92
+159.11
+2,790.88
+Vanguard Industrials ETF
+VIS
+9.311
+253.43
+257.31
+36.12
+2,359.78
+Vanguard Mid-Cap ETF
+VO
+4.975
+263.74
+262.13
+7.99
+1,312.09
+Vanguard Russell 1000 Growth ETF
+VONG
+20.387
+102.74
+98.99
+76.41
+2,094.51
+Vanguard S&P 500 Growth ETF
+VOOG
+5.737
+366.14
+351.76
+82.52
+2,100.62
+Vanguard Total World Stock ETF
+VT
+8.311
+117.39
+115.73
+13.81
+975.61
+Vanguard Total Stock Market ETF
+VTI
+6.625
+289.10
+285.60
+23.18
+1,915.28
+Vanguard Growth ETF
+VUG
+6.281
+410.23
+389.98
+127.19
+2,576.84
+Technology Select Sector SPDR
+XLK
+5.459
+232.21
+224.05
+44.56
+1,267.61
+

@@ -1,0 +1,392 @@
+Name
+Symbol
+Shares
+Price
+Average cost
+Total return
+Equity
+First Trust RBA American Industrial Renaissance ETF
+AIRR
+2.532
+80.00
+80.78
+1.97
+202.58
+Amazon
+AMZN
+10.854
+232.53
+115.28
+1,272.53
+2,523.78
+Amplify Transformational Data Sharing ETF
+BLOK
+21.73
+48.73
+48.31
+9.22
+1,058.92
+Berkshire Hathaway
+BRK.B
+0.021
+469.41
+468.38
+0.02
+10.02
+Comcast
+CMCSA
+10.314
+34.41
+38.55
+42.63
+354.95
+Capital One
+COF
+3.158
+198.79
+74.95
+391.07
+627.74
+Cognizant
+CTSH
+264.525
+86.96
+43.48
+11,500.67
+23,003.12
+Discover Financial Services
+DFS
+2.544
+195.41
+46.56
+378.63
+497.06
+Disney
+DIS
+1.982
+109.01
+105.94
+6.09
+216.09
+WisdomTree India Earnings Fund
+EPI
+28.2
+43.13
+46.99
+108.77
+1,216.28
+iShares Ethereum Trust ETF
+ETHA
+16.848
+20.47
+25.10
+78.08
+344.87
+Fidelity Wise Origin Bitcoin Fund
+FBTC
+1.349
+85.47
+89.49
+5.43
+115.32
+Fidelity Covington Trust Fidelity Crypto Industry and Digital Payments ETF
+FDIG
+28.843
+34.46
+36.39
+55.77
+993.93
+iShares Gold Trust
+IAU
+11.797
+55.22
+50.42
+56.65
+651.43
+iShares Bitcoin Trust ETF
+IBIT
+30.259
+55.65
+41.92
+415.31
+1,683.89
+iShares Blockchain and Tech ETF
+IBLC
+11.73
+35.88
+35.15
+8.58
+420.88
+iShares Core S&P MidCap ETF
+IJH
+43.201
+64.02
+50.25
+595.02
+2,765.72
+iShares S&P SmallCap 600 ETF
+IJR
+22.004
+117.31
+98.70
+409.59
+2,581.23
+iShares Morningstar Growth ETF
+ILCG
+55.365
+92.95
+64.31
+1,585.50
+5,146.19
+iShares MSCI India ETF
+INDA
+65.606
+50.60
+45.15
+357.40
+3,319.68
+Intel
+INTC
+6.009
+19.73
+48.50
+172.91
+118.57
+iShares Russell 1000 Value ETF
+IWD
+5.106
+193.73
+154.95
+197.99
+989.15
+iShares Russell 1000 Growth ETF
+IWF
+10.305
+412.32
+284.79
+1,314.17
+4,249.02
+iShares Russell Top 200 Growth ETF
+IWY
+18.947
+239.36
+208.70
+580.89
+4,535.25
+JD.com
+JD
+11.174
+42.25
+41.63
+6.87
+472.11
+iShares MSCI China ETF
+MCHI
+11.099
+51.18
+41.37
+108.91
+568.03
+SPDR S&P 400 Mid Cap Growth ETF
+MDYG
+15.262
+89.77
+68.42
+325.77
+1,370.01
+Vanguard Mega Cap ETF
+MGC
+23.791
+219.48
+177.76
+992.49
+5,221.63
+Vanguard Mega Cap 300 Growth ETF
+MGK
+14.906
+352.32
+274.71
+1,156.89
+5,251.72
+Microsoft
+MSFT
+1.562
+411.80
+160.99
+391.87
+643.39
+iShares National Muni Bond ETF
+MUB
+2.382
+106.73
+106.86
+0.31
+254.19
+Invesco QQQ
+QQQ
+6.496
+528.50
+330.67
+1,285.16
+3,433.33
+Invesco Exchange-Traded Fund Trust II Invesco NASDAQ 100 ETF
+QQQM
+27.737
+217.48
+177.35
+1,113.19
+6,032.14
+abrdn Physical Silver Shares ETF
+SIVR
+11.597
+30.55
+29.10
+16.78
+354.29
+VanEck Semiconductor ETF
+SMH
+15.835
+249.26
+246.60
+42.04
+3,946.99
+iShares MSCI India Small-Cap ETF
+SMIN
+23.645
+68.63
+78.84
+241.51
+1,622.74
+iShares Semiconductor ETF
+SOXX
+5.733
+219.21
+229.50
+58.99
+1,256.61
+Unilever
+UL
+5.429
+58.26
+54.69
+19.38
+316.27
+Vanguard Materials ETF
+VAW
+10.313
+197.65
+174.16
+242.26
+2,038.29
+Vanguard Small-Cap ETF
+VB
+19.902
+248.30
+207.69
+808.28
+4,941.56
+Vanguard Consumer Discretionary ETF
+VCR
+5.703
+379.44
+259.63
+683.26
+2,163.82
+Vanguard FTSE Developed Markets ETF
+VEA
+88.591
+50.51
+46.98
+313.15
+4,474.75
+Vanguard FTSE All-World ex-US ETF
+VEU
+19.956
+60.00
+52.77
+144.25
+1,197.37
+Vanguard Financials ETF
+VFH
+27.986
+125.64
+88.61
+1,036.32
+3,516.21
+Vanguard Information Technology ETF
+VGT
+7.228
+628.50
+439.46
+1,366.40
+4,542.78
+Vanguard Industrials ETF
+VIS
+19.543
+266.96
+207.53
+1,161.42
+5,217.29
+Vanguard Mid-Cap ETF
+VO
+17.963
+277.79
+228.83
+879.56
+4,989.99
+Vanguard Russell 1000 Growth ETF
+VONG
+48.726
+105.66
+82.00
+1,152.95
+5,148.41
+Vanguard S&P 500 ETF
+VOO
+6.935
+555.42
+395.82
+1,106.90
+3,852.04
+Vanguard S&P 500 Growth ETF
+VOOG
+14.034
+381.18
+291.68
+1,256.01
+5,349.57
+Vanguard Mid-Cap Growth ETF
+VOT
+0.753
+276.77
+271.67
+3.84
+208.39
+Vanguard Total World Stock ETF
+VT
+33.298
+122.34
+109.22
+436.85
+4,073.65
+Vanguard Total Stock Market ETF
+VTI
+17.137
+299.08
+247.32
+887.04
+5,125.37
+Vanguard Growth ETF
+VUG
+10.641
+420.30
+286.69
+1,421.77
+4,472.44
+Technology Select Sector SPDR
+XLK
+20.11
+236.01
+220.80
+305.98
+4,746.28

@@ -1,0 +1,169 @@
+Name
+Symbol
+Shares
+Price
+Average cost
+Total return
+Equity
+Amplify Transformational Data Sharing ETF
+BLOK
+1.219
+44.33
+49.08
+5.80
+54.05
+WisdomTree India Earnings Fund
+EPI
+10.401
+45.82
+47.85
+21.14
+476.56
+iShares Ethereum Trust ETF
+ETHA
+5.65
+26.15
+26.95
+4.49
+147.76
+Fidelity Covington Trust Fidelity Crypto Industry and Digital Payments ETF
+FDIG
+1.609
+33.30
+37.19
+6.26
+53.59
+iShares Gold Trust
+IAU
+1.006
+50.15
+49.97
+0.18
+50.44
+iShares Bitcoin Trust ETF
+IBIT
+13.639
+55.30
+41.08
+193.87
+754.22
+iShares Morningstar Growth ETF
+ILCG
+12.969
+89.59
+79.86
+126.18
+1,161.93
+iShares MSCI India ETF
+INDA
+14.621
+53.42
+54.89
+21.54
+781.05
+iShares Russell 1000 Growth ETF
+IWF
+2.899
+400.63
+356.18
+128.85
+1,161.45
+iShares Russell Top 200 Growth ETF
+IWY
+1.001
+234.35
+235.03
+0.68
+234.52
+iShares MSCI China ETF
+MCHI
+10.764
+46.02
+45.16
+9.30
+495.34
+Vanguard Mega Cap 300 Growth ETF
+MGK
+0.602
+346.00
+345.60
+0.24
+208.14
+Invesco Exchange-Traded Fund Trust II Invesco NASDAQ 100 ETF
+QQQM
+5.394
+210.16
+193.86
+87.92
+1,133.52
+abrdn Physical Silver Shares ETF
+SIVR
+1.907
+28.22
+29.74
+2.90
+53.80
+VanEck Semiconductor ETF
+SMH
+3.335
+244.99
+244.35
+2.13
+816.94
+iShares MSCI India Small-Cap ETF
+SMIN
+8.806
+77.01
+79.86
+25.11
+678.11
+Vanguard Financials ETF
+VFH
+1.725
+117.87
+121.75
+6.69
+203.38
+Vanguard Information Technology ETF
+VGT
+1.871
+621.34
+556.98
+120.41
+1,162.56
+Vanguard Russell 1000 Growth ETF
+VONG
+2.407
+102.74
+103.84
+2.65
+247.25
+Vanguard S&P 500 Growth ETF
+VOOG
+2.514
+366.14
+340.46
+64.54
+920.29
+Vanguard Total Stock Market ETF
+VTI
+4.055
+289.10
+268.70
+82.73
+1,172.36
+Vanguard Growth ETF
+VUG
+2.835
+410.23
+364.85
+128.63
+1,162.89
+Technology Select Sector SPDR
+XLK
+0.319
+232.21
+222.89
+2.98
+74.16
+Stocks & options13,204.31

@@ -1,0 +1,42 @@
+First Trust RBA American Industrial Renaissance ETF,AIRR
+Amplify Transformational Data Sharing ETF,BLOK
+Fidelity Covington Trust Fidelity Crypto Industry and Digital Payments ETF,FDIG
+Invesco Exchange-Traded Fund Trust II Invesco NASDAQ 100 ETF,QQQM
+Invesco QQQ,QQQ
+ProShares UltraPro QQQ,TQQQ
+SPDR S&P 400 Mid Cap Growth ETF,MDYG
+Technology Select Sector SPDR,XLK
+VanEck Semiconductor ETF,SMH
+Vanguard Consumer Discretionary ETF,VCR
+Vanguard FTSE All-World ex-US ETF,VEU
+Vanguard FTSE Developed Markets ETF,VEA
+Vanguard Financials ETF,VFH
+Vanguard Growth ETF,VUG
+Vanguard Health Care ETF,VHT
+Vanguard Industrials ETF,VIS
+Vanguard Information Technology ETF,VGT
+Vanguard Materials ETF,VAW
+Vanguard Mega Cap 300 Growth ETF,MGK
+Vanguard Mega Cap ETF,MGC
+Vanguard Mid-Cap ETF,VO
+Vanguard Russell 1000 Growth ETF,VONG
+Vanguard S&P 500 ETF,VOO
+Vanguard S&P 500 Growth ETF,VOOG
+Vanguard Small-Cap ETF,VB
+Vanguard Total Stock Market ETF,VTI
+Vanguard Total World Stock ETF,VT
+WisdomTree India Earnings Fund,EPI
+iShares Core Dividend Growth ETF,DGRO
+iShares Core S&P MidCap ETF,IJH
+iShares MSCI China ETF,MCHI
+iShares MSCI EAFE ETF,EFA
+iShares MSCI India ETF,INDA
+iShares MSCI India Small-Cap ETF,SMIN
+iShares Morningstar Growth ETF,ILCG
+iShares National Muni Bond ETF,MUB
+iShares Russell 1000 Growth ETF,IWF
+iShares Russell 1000 Value ETF,IWD
+iShares Russell Top 200 Growth ETF,IWY
+iShares S&P 500 BuyWrite ETF,IVVW
+iShares S&P SmallCap 600 ETF,IJR
+iShares Semiconductor ETF,SOXX

@@ -1,0 +1,56 @@
+Name
+Symbol
+Shares
+Price
+Average cost
+Total return
+Equity
+iShares Bitcoin Trust ETF
+IBIT
+6.053
+55.30
+43.84
+69.36
+334.74
+iShares MSCI China ETF
+MCHI
+14.536
+46.02
+44.98
+15.16
+668.97
+Vanguard Mega Cap 300 Growth ETF
+MGK
+1.85
+346.00
+262.91
+153.73
+640.15
+Invesco Exchange-Traded Fund Trust II Invesco NASDAQ 100 ETF
+QQQM
+1.77
+210.16
+166.30
+77.63
+371.95
+iShares MSCI India Small-Cap ETF
+SMIN
+1
+77.01
+69.70
+7.30
+77.04
+Vanguard Russell 1000 Growth ETF
+VONG
+5.503
+102.74
+78.35
+134.20
+565.36
+Vanguard S&P 500 Growth ETF
+VOOG
+1.86
+366.14
+272.23
+174.72
+681.19
